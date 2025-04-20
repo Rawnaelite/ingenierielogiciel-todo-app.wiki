@@ -1,7 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h2 data-start="263" data-end="313" class="">🧾 1er Rendu : Création d’un Cahier des Charges</h2>
-<h3 data-start="315" data-end="354" class="">🔗 Lien de la page Wiki</h3>
+<!--StartFragment--><h3 data-start="315" data-end="354" class="">Lien de la page Wiki (à créer)</h3>
 <blockquote data-start="355" data-end="452">
 <p data-start="357" data-end="452" class=""> <a data-start="362" data-end="452" rel="noopener" target="_new" class="" href="https://github.com/BhoirSujit/todo-app/wiki">https://github.com/BhoirSujit/todo-app/wiki</a></p>
 </blockquote>
@@ -9,7 +8,7 @@
 <h3 data-start="459" data-end="521" class="">📝 <strong data-start="466" data-end="521">1. Description détaillée du projet et des objectifs</strong></h3>
 <p data-start="523" data-end="586" class=""><strong data-start="523" data-end="540">Nom du projet</strong> : ToDo App – Application de gestion de tâches</p>
 <p data-start="588" data-end="926" class=""><strong data-start="588" data-end="610">Objectif principal</strong> :<br data-start="612" data-end="615">
- Une application web simple permettant à un utilisateur de créer, visualiser, modifier et supprimer des tâches. L’objectif est d’appliquer une architecture <strong data-start="781" data-end="795">Full Stack</strong> (Frontend + Backend + Base de données) et de mettre en œuvre les bonnes pratiques DevOps (versioning, intégration continue, etc.).</p>
+Une application web simple permettant à un utilisateur de créer, visualiser, modifier et supprimer des tâches. L’objectif est d’appliquer une architecture <strong data-start="781" data-end="795">Full Stack</strong> (Frontend + Backend + Base de données) et de mettre en œuvre les bonnes pratiques DevOps (versioning, intégration continue, etc.).</p>
 <p data-start="928" data-end="961" class=""><strong data-start="928" data-end="961">Fonctionnalités principales :</strong></p>
 <ul data-start="962" data-end="1162">
 <li data-start="962" data-end="1015" class="">
@@ -30,7 +29,7 @@
 </ul>
 <hr data-start="1164" data-end="1167" class="">
 <h3 data-start="1169" data-end="1222" class="">👥 <strong data-start="1176" data-end="1222">2. Identification des acteurs et des rôles</strong></h3>
-<div class="pointer-events-none relative left-[50%]! flex w-[100cqw] translate-x-[-50%] justify-center *:pointer-events-auto"><div class="tableContainer horzScrollShadows">
+<div class="group pointer-events-none relative flex justify-center *:pointer-events-auto"><span class="pointer-events-none absolute start-full top-4 z-10 hidden h-full w-fit ps-2 md:block" data-state="closed"><button class="hover:bg-token-main-surface-secondary text-token-text-secondary pointer-events-auto rounded-lg px-1 py-1 opacity-0 transition-opacity duration-200 group-focus-within:opacity-100 group-hover:opacity-100"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-md-heavy"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 5C7 3.34315 8.34315 2 10 2H19C20.6569 2 22 3.34315 22 5V14C22 15.6569 20.6569 17 19 17H17V19C17 20.6569 15.6569 22 14 22H5C3.34315 22 2 20.6569 2 19V10C2 8.34315 3.34315 7 5 7H7V5ZM9 7H14C15.6569 7 17 8.34315 17 10V15H19C19.5523 15 20 14.5523 20 14V5C20 4.44772 19.5523 4 19 4H10C9.44772 4 9 4.44772 9 5V7ZM5 9C4.44772 9 4 9.44772 4 10V19C4 19.5523 4.44772 20 5 20H14C14.5523 20 15 19.5523 15 19V10C15 9.44772 14.5523 9 14 9H5Z" fill="currentColor"></path></svg></button></span><div class="tableContainer horzScrollShadows relative">
 Acteur | Rôle
 -- | --
 Utilisateur final | Gère ses tâches personnelles (CRUD tâches)
@@ -79,7 +78,7 @@ Scrum Master (si projet en équipe) | Supervise la planification et l’organisa
 <p data-start="2248" data-end="2334" class="">Utilisation d’un framework moderne (React pour le front-end, Express pour le back-end)</p>
 </li>
 <li data-start="2335" data-end="2375" class="">
-<p data-start="2337" data-end="2375" class="">Stockage des données en base (MongoDB)</p>
+<p data-start="2337" data-end="2375" class="">Stockage des données en base</p>
 </li>
 <li data-start="2376" data-end="2401" class="">
 <p data-start="2378" data-end="2401" class="">Code versionné avec Git</p>
@@ -123,9 +122,7 @@ Scrum Master (si projet en équipe) | Supervise la planification et l’organisa
 <p data-start="2948" data-end="2993" class="">Tests automatiques sur l’intégration continue</p>
 </li>
 <li data-start="2994" data-end="3038" class="">
-<p data-start="2997" data-end="3038" class="">Merge vers <code data-start="3008" data-end="3014">main</code> après validation finale</p>
-</li>
-</ol>
+<p data-start="2997" data-end="3038" class="">Merge vers <code data-start="3008" data-end="3014">main</code> après validation finale</p></li></ol><!--EndFragment-->
 <h4 data-start="3040" data-end="3067" class="">Stratégie de version :</h4>
 <ul data-start="3068" data-end="3272">
 <li data-start="3068" data-end="3272" class="">
