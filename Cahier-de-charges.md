@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h3 data-start="315" data-end="354" class="">Lien de la page Wiki (à créer)</h3>
+<!--StartFragment--><h3 data-start="315" data-end="354" class="">Lien de la page Wiki </h3>
 <blockquote data-start="355" data-end="452">
 <p data-start="357" data-end="452" class=""> <a data-start="362" data-end="452" rel="noopener" target="_new" class="" href="https://github.com/BhoirSujit/todo-app/wiki">https://github.com/BhoirSujit/todo-app/wiki</a></p>
 </blockquote>
